@@ -6,8 +6,7 @@ const multer = require("multer");
 const jwt = require("jsonwebtoken");
 const path = require("path");
 const cors = require("cors");
-const { type } = require("os");
-const { verify } = require("crypto");
+
 
 
 app.use(express.json());
